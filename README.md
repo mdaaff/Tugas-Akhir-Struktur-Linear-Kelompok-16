@@ -18,17 +18,6 @@ Notebook pengerjaan:
 2. Muhammad Daffa
 3. Muhammad Nur Ataya
 
-## Pembagian Tugas
-
-| Nama | Tanggung Jawab |
-|---|---|
-| Muhammad Nur Ataya | Pembuatan kode final |
-| Hilmotomo Abdillah | Pembuatan video presentasi |
-| Muhammad Daffa | Editing video dan pengelolaan repository |
-
-## Video Presentasi
-
-Link YouTube: *Akan ditambahkan setelah video selesai.*
 
 ## Mata Kuliah
 
